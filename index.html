@@ -7,6 +7,7 @@
 <meta name="description" content="Invitaciones digitales para bodas, XV años, graduaciones y todo evento. Menús digitales y páginas web en Loja, Ecuador.">
 <title>Páginas Web Loja | Invitaciones digitales y diseño web</title>
 <link rel="icon" href="foto.png">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
@@ -29,7 +30,7 @@ section{padding:48px 0}
 .center{text-align:center}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:22px;margin-top:24px}
 .card{display:flex;flex-direction:column;background:#fffdf9;border:1px solid #e8ddd0;border-radius:20px;overflow:hidden}
-.card>a>img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.card>a>img{display:block;width:100%;height:auto}
 .body{display:flex;flex-direction:column;flex:1;padding:22px}
 .price{margin-top:auto;padding-top:16px;text-align:center;font-size:1.05rem;color:#73513b}
 .price b{font-size:1.9rem;display:block;line-height:1.2}
@@ -45,13 +46,57 @@ footer p,footer a{color:#e8d8c3}
 footer h3{color:#fff}
 .wa{position:fixed;right:18px;bottom:18px;width:56px;height:56px;border-radius:50%;background:#287d50;display:grid;place-items:center;font-size:1.5rem;text-decoration:none;z-index:9}
 .price:empty{display:none}
+#quinceanos,#graduaciones,#bautizos{padding:32px 0}
+/* Diseño elegante */
+html{scroll-padding-top:140px}
+body{background:#fcfaf6;color:#3b2e25;font-weight:400;line-height:1.75}
+h1,h2,h3,h4{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;letter-spacing:.005em}
+h1{font-size:clamp(2.6rem,6vw,4.4rem);line-height:1.05}
+h2{font-size:clamp(2.3rem,5vw,3.5rem)}
+h3{font-size:1.75rem}
+h2::after{content:"";display:block;width:64px;height:1px;background:#b89a6e;margin:16px auto 6px}
+section{padding:clamp(56px,8vw,96px) 0}
+#quinceanos,#graduaciones,#bautizos{padding:52px 0}
+.soft{background:#f4ede3}
+header{background:#fcfaf6f2;backdrop-filter:blur(12px);border-bottom:1px solid #e3d6c3}
+.nav{justify-content:center;gap:8px}
+.logo{width:100%;justify-content:center;font:600 1.6rem 'Cormorant Garamond',Georgia,serif}
+nav{gap:28px}
+nav a{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;padding:4px 0;border-bottom:1px solid transparent}
+nav a:hover{border-color:#b89a6e}
+.btn{border-radius:2px;padding:14px 28px;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;border:1px solid #493126;transition:background .25s,color .25s}
+.btn:hover{background:transparent;color:#493126}
+.grid{gap:32px;margin-top:40px}
+.card,.box{border-radius:3px;border:1px solid #e3d6c3;box-shadow:0 14px 40px #49312610}
+.card{padding:10px;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-5px);box-shadow:0 22px 48px #49312620}
+.body{text-align:center;padding:24px 16px 14px;align-items:center}
+.body .btn{margin-top:auto}
+.price b,.planes b{font-family:'Cormorant Garamond',Georgia,serif;font-variant-numeric:lining-nums}
+.price b{font-size:2.6rem}
+input,select,textarea{border-radius:2px;border-color:#d8c8b0}
+:focus-visible{outline:2px solid #b89a6e;outline-offset:3px}
+.hero img{filter:drop-shadow(0 20px 30px #49312625)}
+footer{padding:56px 15px}
+@media(max-width:640px){.logo{font-size:1.35rem}nav{gap:18px}}
+/* Mesa y sillas */
+.escena{position:relative;width:280px;height:280px;margin:18px auto 0;border-radius:50%;background:radial-gradient(circle,#e9dcc8 0,#f4ede3 55%,transparent 72%)}
+.silla{position:absolute;left:50%;top:50%;width:52px;height:52px;margin:-26px;transform:rotate(var(--g)) translateY(-108px)}
+.silla::before{content:"";position:absolute;inset:8px 5px 2px;border-radius:12px 12px 16px 16px;background:radial-gradient(circle at 50% 40%,#fffaf0,#e3d3b8 75%,#c9b08a);border:3px solid #8a6234;box-shadow:0 6px 10px #30201845}
+.silla::after{content:"";position:absolute;left:3px;right:3px;top:0;height:14px;border-radius:20px 20px 6px 6px;background:linear-gradient(#d4a865,#8a6234 60%,#5c3d1e);box-shadow:0 3px 5px #30201850}
+.silla.tuya::before{background:radial-gradient(circle at 50% 40%,#8fd3a8,#287d50 80%);border-color:#d4a865;box-shadow:0 0 0 4px #287d5045,0 0 18px #287d50}
+.mantel{position:absolute;inset:61px;border-radius:50%;background:repeating-conic-gradient(#0000 0 8deg,#8a623412 12deg,#0000 16deg),radial-gradient(circle at 38% 32%,#fff,#f6efe2 55%,#d9c9ac);box-shadow:0 14px 24px #30201855,inset 0 0 0 6px #fffaf0,inset 0 0 0 8px #c9a86e}
+.plato{position:absolute;left:50%;top:50%;width:26px;height:26px;margin:-13px;border-radius:50%;background:radial-gradient(circle,#fff 0 7px,#c9a86e 8px 9px,#fff 10px);box-shadow:0 2px 5px #30201840;transform:rotate(var(--g)) translateY(-60px)}
+.centro{position:absolute;inset:47px;display:grid;place-content:center;border-radius:50%;background:radial-gradient(circle at 40% 30%,#73513b,#302018);border:3px solid #c9a86e;color:#f8eee2;line-height:1.1;box-shadow:0 4px 10px #30201860}
+.centro small{font-size:.55rem;letter-spacing:.2em}
+.centro b{font:600 2.1rem 'Cormorant Garamond',Georgia,serif;font-variant-numeric:lining-nums}
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
 <a class="logo" href="#bodas"><img src="foto.png" alt="Logo">Páginas Web Loja</a>
 <nav aria-label="Navegación principal">
-<a href="#bodas">Boda</a><a href="#quinceanos">Quinceaños</a><a href="#graduaciones">Graduaciones</a><a href="#promociones">Promociones</a><a href="#servicios">Servicios</a><a href="#contacto">Contacto</a>
+<a href="#bodas">Boda</a><a href="#quinceanos">Quinceaños</a><a href="#graduaciones">Graduaciones</a><a href="#bautizos">Bautizos</a><a href="#savethedate">Save the Date</a><a href="#buscador">Buscador de Mesa</a><a href="#promociones">Promociones</a><a href="#servicios">Servicios</a><a href="#contacto">Contacto</a>
 </nav>
 </div></header>
 
@@ -59,6 +104,24 @@ footer h3{color:#fff}
 <section id="bodas"><div class="wrap">
 <div class="center"><h2>Invitaciones de boda</h2><p>Se adaptan a sus colores y temática.</p></div>
 <div class="grid" id="gridBodas"></div>
+</div></section>
+
+<section id="quinceanos" class="soft"><div class="wrap center">
+<h2>Quinceaños</h2><p>Un diseño personalizado con tu temática y tus colores.</p>
+<a class="btn" data-wa="Hola, quiero ver diseños de invitaciones de XV años.">Ver diseños disponibles</a>
+</div></section>
+
+<section id="graduaciones"><div class="wrap center">
+<h2>Graduaciones</h2><p>Celebra tu logro con una invitación personalizada.</p>
+<a class="btn" href="https://wa.me/593960934663?text=Hola%2C%20quiero%20ver%20los%20dise%C3%B1os%20disponibles%20de%20invitaciones%20de%20graduaci%C3%B3n." target="_blank" rel="noopener">Ver diseños disponibles</a>
+</div></section>
+
+<section id="bautizos" class="soft"><div class="wrap center">
+<h2>Bautizos</h2><p>Comparte este momento especial con una invitación personalizada.</p>
+<a class="btn" href="https://wa.me/593960934663?text=Hola%2C%20quiero%20ver%20los%20dise%C3%B1os%20disponibles%20de%20invitaciones%20de%20bautizo." target="_blank" rel="noopener">Ver diseños disponibles</a>
+</div></section>
+
+<section id="paquetes"><div class="wrap center">
 <style>
 /* Estilo de beneficios y precios */
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&display=swap');
@@ -74,24 +137,38 @@ footer h3{color:#fff}
 .planes span{display:block;font-size:.88rem;line-height:1.6;color:#75675c}
 .planes>div:last-child :is(b,strong,span){color:#f8eee2}
 </style>
-<div class="center"><div class="incluye"><h4>Los dos paquetes incluyen</h4><ul><li>🎶 Música personalizada</li><li>⏳ Cuenta regresiva para el gran día</li><li>📍 Ubicación con GPS</li><li>💌 Confirmación de asistencia en línea por WhatsApp o mediante formulario, con las respuestas guardadas en Excel</li><li>🎁 Sección de regalos (cuenta bancaria o enlace a tienda)</li><li>👗 Dress code personalizado</li><li>📸 Galería de fotos y video</li><li>🎧 Playlist de YouTube</li><li>📷 Álbum colaborativo</li></ul></div><div class="planes"><div><b>$55</b><strong>Sin nombres</strong><span>Una misma invitación para todos, con número de pases.</span></div><div><b>$85</b><strong>Con nombres</strong><span>Cada invitado ve su nombre y sus pases.</span></div></div></div>
-</div></section>
-
-<section id="quinceanos" class="soft"><div class="wrap center">
-<h2>Quinceaños</h2><p>Un diseño personalizado con tu temática y tus colores.</p>
-<a class="btn" data-wa="Hola, quiero ver diseños de invitaciones de XV años.">Ver diseños disponibles</a>
+<h2>Paquetes y precios</h2><p>Para bodas, XV años, graduaciones y bautizos.</p>
 <div class="incluye"><h4>Los dos paquetes incluyen</h4><ul><li>🎶 Música personalizada</li><li>⏳ Cuenta regresiva para el gran día</li><li>📍 Ubicación con GPS</li><li>💌 Confirmación de asistencia en línea por WhatsApp o mediante formulario, con las respuestas guardadas en Excel</li><li>🎁 Sección de regalos (cuenta bancaria o enlace a tienda)</li><li>👗 Dress code personalizado</li><li>📸 Galería de fotos y video</li><li>🎧 Playlist de YouTube</li><li>📷 Álbum colaborativo</li></ul></div>
-<div class="planes"><div><b>$55</b><strong>Sin nombres</strong><span>Una misma invitación para todos, con número de pases.</span></div><div><b>$85</b><strong>Con nombres</strong><span>Cada invitado ve su nombre y sus pases.</span></div></div>
+<div class="planes"><div><b>$50</b><strong>Paquete 1: Invitación general</strong><span>Una misma invitación para todos, con número de pases.</span></div><div><b>$75</b><strong>Paquete 2: Con nombre de cada invitado</strong><span>Cada invitado ve su nombre y sus pases.</span></div></div>
 </div></section>
 
-<section id="graduaciones"><div class="wrap center">
-<h2>Graduaciones</h2><p>Celebra tu logro con una invitación personalizada.</p>
-<a class="btn" data-wa="Hola, quiero cotizar una invitación de graduación.">Cotizar graduación</a>
-<div class="incluye"><h4>Los dos paquetes incluyen</h4><ul><li>🎶 Música personalizada</li><li>⏳ Cuenta regresiva para el gran día</li><li>📍 Ubicación con GPS</li><li>💌 Confirmación de asistencia en línea por WhatsApp o mediante formulario, con las respuestas guardadas en Excel</li><li>🎁 Sección de regalos (cuenta bancaria o enlace a tienda)</li><li>👗 Dress code personalizado</li><li>📸 Galería de fotos y video</li><li>🎧 Playlist de YouTube</li><li>📷 Álbum colaborativo</li></ul></div>
-<div class="planes"><div><b>$55</b><strong>Sin nombres</strong><span>Una misma invitación para todos, con número de pases.</span></div><div><b>$85</b><strong>Con nombres</strong><span>Cada invitado ve su nombre y sus pases.</span></div></div>
+<section id="savethedate" class="soft"><div class="wrap">
+<div class="center"><h2>Save the Date</h2><p>Avisa tu fecha con anticipación para que tus invitados la reserven.</p></div>
+<div class="grid" id="gridSave"></div>
 </div></section>
 
-<section id="promociones" class="soft"><div class="wrap">
+<section id="buscador"><div class="wrap center">
+<h2>Buscador de Mesa con QR</h2>
+<p>Ayuda a tus invitados a encontrar su lugar sin filas ni listas impresas.</p>
+<div class="grid">
+<div class="box"><h3>1. Escanea</h3><p>El invitado escanea con su celular el código QR colocado en la entrada del evento.</p></div>
+<div class="box"><h3>2. Busca</h3><p>Escribe su nombre en el buscador que se abre en su navegador.</p></div>
+<div class="box"><h3>3. Encuentra</h3><p>Ve al instante el número de mesa que tiene asignado.</p></div>
+</div>
+<div class="box" style="max-width:520px;margin:24px auto">
+<h3>Pruébalo aquí</h3>
+<label for="guest">Escribe el nombre de un invitado</label>
+<input id="guest" list="guests" placeholder="Ej.: María López" autocomplete="off">
+<datalist id="guests"></datalist>
+<div class="escena" id="escena" aria-hidden="true"><div class="mantel" id="mantel"><div class="centro"><small>MESA</small><b id="num">?</b></div></div></div>
+<p id="seat" role="status" style="margin:16px 0 0;font-size:1.2rem;font-weight:600;color:#493126"></p>
+<p style="margin:8px 0 0;font-size:.8rem">Demostración con nombres de ejemplo.</p>
+</div>
+<div class="price" style="margin-bottom:16px"><b>$20</b></div>
+<a class="btn" data-wa="Hola, quiero el Buscador de Mesa con QR.">Pedir Buscador de Mesa</a>
+</div></section>
+
+<section id="promociones"><div class="wrap">
 <div class="center"><h2>Promociones</h2><p>Con confirmación por WhatsApp y ubicación GPS.</p></div>
 <div class="grid" id="gridPromos"></div>
 </div></section>
@@ -116,8 +193,10 @@ footer h3{color:#fff}
 <div class="grid">
 <article class="card"><a href="https://cftr28.github.io/menupapas/" target="_blank" rel="noopener"><img src="papas.jpg" alt="Ejemplo de menú digital" loading="lazy"></a>
 <div class="body"><h3>Menú y catálogo digital</h3><p>Muestra tus platos, productos y precios desde un enlace.</p><div class="price"><b>$35</b></div></div></article>
-<article class="card"><div class="body"><h3>🌐 Landing page</h3><p>Presenta tu empresa, servicio o producto. Diseño adaptable, información organizada y botones de contacto. Consulta las opciones de dominio y hosting de tu plan.</p><div class="price"><b>$120</b></div></div></article>
-<article class="card"><div class="body"><h3>🛒 Tienda online</h3><p>Catálogo de productos, diseño para celulares y computadoras y opciones de contacto y pedido. Consulta las características del paquete.</p><div class="price"><b>$290</b></div></div></article>
+<article class="card"><a href="#contacto"><img src="100.png" alt="Ejemplo de página web" loading="lazy"></a>
+<div class="body"><h3>🌐 Páginas Web</h3><p>Presenta tu empresa, servicio o producto. Diseño adaptable, información organizada y botones de contacto. Consulta las opciones de dominio y hosting de tu plan.</p><div class="price"><b>$120</b></div></div></article>
+<article class="card"><a href="#contacto"><img src="200.png" alt="Ejemplo de tienda online" loading="lazy"></a>
+<div class="body"><h3>🛒 Tienda online</h3><p>Catálogo de productos, diseño para celulares y computadoras y opciones de contacto y pedido. Consulta las características del paquete.</p><div class="price"><b>$290</b></div></div></article>
 </div>
 </div></section>
 
@@ -128,19 +207,17 @@ footer h3{color:#fff}
 <label for="service">¿Qué servicio necesitas?</label>
 <select id="service" required>
 <option value="">Selecciona un servicio</option>
-<option>Invitación de boda general con número de pases $55</option>
-<option>Invitaciones de boda con nombres y pases $85</option>
-<option>Invitación XV años general con número de pases $55</option>
-<option>Invitaciones XV años con nombres y pases $85</option>
-<option>Invitación de graduación general con número de pases $55</option>
-<option>Invitaciones de graduación con nombres y pases $85</option>
+<option>Paquete 1: Invitación general $50</option>
+<option>Paquete 2: Con nombre de cada invitado $75</option>
 <option>Promoción de invitación digital $20</option>
+<option>Save the Date $20</option>
+<option>Buscador de Mesa con QR $20</option>
 <option>Menú digital $35</option>
-<option>Landing page $120</option>
+<option>Páginas Web $120</option>
 <option>Tienda online $290</option>
 <option>Otro proyecto digital</option>
 </select>
-<label for="message">Detalles (opcional)</label><textarea id="message" rows="4"></textarea>
+<label for="message">Detalles (opcional)</label><textarea id="message" rows="4" placeholder="Tipo de evento, fecha y temática"></textarea>
 <button class="btn">Enviar solicitud por WhatsApp</button>
 </form>
 </div></section>
@@ -173,6 +250,11 @@ document.getElementById('gridBodas').innerHTML=[
   ['Boda Isabella','boda_digital/','rosas.jpg','Estilo floral con ceremonia y recepción.']
 ].map(d=>card(...d,'')).join('');
 
+document.getElementById('gridSave').innerHTML=[
+  ['Save the Date 1','savethedate2/','save1.png','Anuncia la fecha de tu evento.'],
+  ['Save the Date 2','savethedate/','save2.png','Anuncia la fecha de tu evento.']
+].map(d=>card(...d,'<b>$20</b>')).join('');
+
 document.getElementById('gridPromos').innerHTML=[
   ['Invitación de boda','boda_10/','boda10.png','Para anunciar su gran día.'],
   ['Invitación de bautizo','bautizo_10/','baut.png','Un diseño delicado para familiares y amigos.'],
@@ -183,6 +265,26 @@ document.querySelectorAll('[data-wa]').forEach(a=>{
   a.href=WA+encodeURIComponent(a.dataset.wa);
   a.target='_blank';
   a.rel='noopener';
+});
+
+const mesas={'María López':3,'Carlos Jaramillo':5,'Ana Torres':1,'José Valdivieso':8,'Daniela Ochoa':2,'Luis Armijos':6};
+const escena=document.getElementById('escena');
+for(let i=0;i<8;i++){
+  const g=`--g:${i*45}deg`;
+  escena.insertAdjacentHTML('afterbegin',`<i class="silla" style="${g}"></i>`);
+  document.getElementById('mantel').insertAdjacentHTML('afterbegin',`<i class="plato" style="${g}"></i>`);
+}
+const sinTildes=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+document.getElementById('guests').innerHTML=Object.keys(mesas).map(n=>`<option value="${n}">`).join('');
+document.getElementById('guest').addEventListener('input',e=>{
+  const q=sinTildes(e.target.value);
+  const hallados=q.length<3?[]:Object.keys(mesas).filter(n=>sinTildes(n).includes(q));
+  document.getElementById('seat').textContent=q.length<3?'':hallados.length
+    ?hallados.map(n=>`${n}: Mesa ${mesas[n]}`).join(' · ')
+    :'No encontramos ese nombre.';
+  document.getElementById('num').textContent=hallados.length?mesas[hallados[0]]:'?';
+  const silla=hallados.length?Object.keys(mesas).indexOf(hallados[0]):-1;
+  escena.querySelectorAll('.silla').forEach((el,i)=>el.classList.toggle('tuya',i===silla));
 });
 
 document.getElementById('form').addEventListener('submit',e=>{
